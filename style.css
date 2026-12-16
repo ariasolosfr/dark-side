@@ -1,4 +1,6 @@
 
+/* تنظیمات کلی */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,316 +12,246 @@ html {
 }
 
 body {
-    background: #080808;
-    color: #eee;
-    font-family: 'Oswald', sans-serif;
+    background-color: #101018;
+    color: white;
+    font-family: Tahoma, sans-serif;
 }
 
-/* HEADER */
+/* سربرگ */
 
 header {
-    height: 80px;
-    padding: 0 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #080808;
-    border-bottom: 1px solid #252525;
-    position: relative;
-    z-index: 10;
+    background-color: #191925;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid #00e5ff;
 }
 
-.logo {
-    font-size: 30px;
-    font-weight: bold;
-    color: white;
-    text-decoration: none;
+header h1 {
+    color: #00e5ff;
+    font-size: 35px;
     letter-spacing: 3px;
 }
 
-.logo span,
-footer span {
-    color: #b00020;
+header p {
+    margin-top: 10px;
+    color: #aaa;
 }
 
 nav {
-    display: flex;
-    gap: 35px;
+    margin-top: 20px;
 }
 
-nav a,
-.social a {
+nav a {
+    color: white;
     text-decoration: none;
-    color: #aaa;
-    font-size: 14px;
+    margin: 15px;
     transition: 0.3s;
 }
 
-nav a:hover,
-.social a:hover {
-    color: #b00020;
+nav a:hover {
+    color: #00e5ff;
 }
 
-.menu-icon {
-    display: none;
-    font-size: 25px;
-}
-
-/* HERO */
+/* بخش معرفی */
 
 .hero {
-    height: 90vh;
-    min-height: 550px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    padding: 0 10%;
-    background:
-        linear-gradient(90deg, #050505 15%, rgba(0,0,0,.75)),
-        url("images/darkside.jpg") center/cover;
-}
-
-.overlay {
-    position: absolute;
-    inset: 0;
+    text-align: center;
+    padding: 90px 20px;
     background: linear-gradient(
-        0deg,
-        #080808,
-        transparent 40%,
-        rgba(0,0,0,.2)
+        135deg,
+        #191925,
+        #252540
     );
 }
 
-.hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 650px;
-}
-
-.subtitle,
-.section-label {
-    color: #b00020;
-    letter-spacing: 5px;
-    font-size: 13px;
-}
-
-.hero h1 {
-    font-size: clamp(70px, 12vw, 130px);
-    line-height: 1;
-    letter-spacing: 5px;
-    margin: 20px 0;
-}
-
-.hero h1 span {
-    color: #b00020;
-}
-
 .hero h2 {
-    font-size: 22px;
-    letter-spacing: 8px;
-    color: #aaa;
+    color: #00e5ff;
+    font-size: 30px;
+    margin-bottom: 20px;
 }
 
-.description {
-    color: #999;
-    line-height: 2;
-    margin: 25px 0 35px;
-    max-width: 450px;
-    font-family: 'Special Elite', cursive;
+.hero p {
+    color: #ccc;
 }
 
-.main-btn {
+.shop-btn {
     display: inline-block;
-    border: 1px solid #b00020;
-    padding: 15px 30px;
-    color: white;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background-color: #00e5ff;
+    color: #101018;
     text-decoration: none;
-    letter-spacing: 2px;
+    border-radius: 8px;
+}
+
+/* عنوان بخش محصولات */
+
+.section-title {
+    text-align: center;
+    margin: 45px 0 30px;
+    color: #00e5ff;
+}
+
+/* چیدمان چهار باکس */
+
+.container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    padding: 30px;
+}
+
+/* طراحی باکس محصولات */
+
+.box {
+    background-color: #202030;
+    border: 1px solid #333;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding-bottom: 20px;
+
     transition: 0.3s;
 }
 
-.main-btn:hover {
-    background: #b00020;
-    box-shadow: 0 0 25px #b0002055;
+/* افکت حرکت موس */
+
+.box:hover {
+    transform: translateY(-8px);
+
+    border-color: #00e5ff;
+
+    box-shadow: 0 0 20px #00e5ff55;
 }
 
-.side-text {
-    position: absolute;
-    right: 3%;
-    top: 50%;
-    writing-mode: vertical-rl;
-    color: #555;
-    letter-spacing: 5px;
+/* عکس محصولات */
+
+.box img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
 }
 
-/* ABOUT */
+/* عنوان محصولات */
 
-.about {
-    padding: 110px 15%;
-    text-align: center;
-}
-
-.about h2,
-.gallery h2 {
-    font-size: 50px;
+.box h3 {
+    color: #00e5ff;
     margin: 20px 0;
 }
 
-.about h2 span,
-.gallery h2 span {
-    color: #b00020;
+/* قیمت */
+
+.box p {
+    color: #ccc;
+    margin-bottom: 20px;
 }
 
-.about > p:last-child {
-    color: #888;
-    font-family: 'Special Elite', cursive;
-    line-height: 2;
-    max-width: 650px;
-    margin: auto;
+/* دکمه خرید */
+
+button {
+    background-color: #00e5ff;
+    color: #101018;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s;
 }
 
-/* GALLERY */
-
-.gallery {
-    padding: 80px 10%;
-    text-align: center;
-    background: #101010;
+button:hover {
+    background-color: white;
+    transform: scale(1.04);
 }
 
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 50px;
-}
+/* سبد خرید */
 
-.gallery-card {
-    height: 350px;
-    position: relative;
-    display: flex;
-    align-items: end;
-    text-align: left;
+.cart-box {
+    background-color: #202030;
+
+    max-width: 700px;
+
+    margin: 20px auto 50px;
+
     padding: 25px;
-    overflow: hidden;
-    border: 1px solid #292929;
-    background-size: cover;
-    background-position: center;
-    transition: 0.4s;
-}
 
-.gallery-card:hover {
-    transform: translateY(-10px);
-    border-color: #b00020;
-}
+    border-radius: 15px;
 
-.art {
-    background-image:
-    linear-gradient(0deg, #000, transparent),
-    url("images/art.jpg");
-}
-
-.music {
-    background-image:
-    linear-gradient(0deg, #000, transparent),
-    url("images/music.jpg");
-}
-
-.vision {
-    background-image:
-    linear-gradient(0deg, #000, transparent),
-    url("images/vision.jpg");
-}
-
-.card-info h3 {
-    font-size: 25px;
-    letter-spacing: 3px;
-}
-
-.card-info p {
-    color: #aaa;
-    font-size: 14px;
-}
-
-/* QUOTE */
-
-.quote {
-    padding: 110px 20px;
     text-align: center;
 }
 
-.quote h2 {
-    font-family: 'Special Elite', cursive;
-    font-size: clamp(18px, 4vw, 35px);
-    color: #ddd;
+#cart-items {
+    margin-bottom: 25px;
+    line-height: 2.5;
 }
 
-.quote p {
-    color: #b00020;
-    margin-top: 25px;
+#total {
+    color: #00e5ff;
+    margin-bottom: 20px;
 }
 
-/* FOOTER */
+/* دکمه خالی کردن سبد */
+
+#clear-cart {
+    background-color: #ff4757;
+    color: white;
+}
+
+/* پایین سایت */
 
 footer {
-    padding: 60px 20px;
+    background-color: #191925;
+
     text-align: center;
-    background: #030303;
-    border-top: 1px solid #222;
+
+    padding: 25px;
+
+    color: #aaa;
+
+    border-top: 1px solid #00e5ff;
 }
 
-footer h2 {
-    font-size: 45px;
-    letter-spacing: 5px;
+footer p {
+    margin: 8px;
 }
 
-footer > p {
-    color: #777;
-    margin-top: 15px;
+/* نمایش در تبلت */
+
+@media (max-width: 900px) {
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
 
-.social {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    margin: 30px;
-}
+/* نمایش در موبایل */
 
-.copyright {
-    font-size: 12px;
-    color: #444;
-}
+@media (max-width: 550px) {
 
-/* MOBILE */
-
-@media (max-width: 768px) {
-
-    header {
-        padding: 0 5%;
-    }
-
-    nav {
-        display: none;
-    }
-
-    .menu-icon {
-        display: block;
-    }
-
-    .hero {
-        padding: 0 7%;
-    }
-
-    .side-text {
-        display: none;
-    }
-
-    .gallery-container {
+    .container {
         grid-template-columns: 1fr;
     }
 
-    .about h2,
-    .gallery h2 {
-        font-size: 35px;
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        margin: 7px;
     }
 
 }

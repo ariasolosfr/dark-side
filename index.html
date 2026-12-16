@@ -1,111 +1,144 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DARKSIDE | Art Beyond The Light</title>
+
+    <title>DarkShop | فروشگاه گیمینگ</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
+    <!-- سربرگ سایت -->
     <header>
-        <a href="#" class="logo">DARK<span>SIDE</span></a>
+        <h1>DARK SHOP</h1>
+        <p>فروشگاه تجهیزات گیمینگ</p>
 
         <nav>
-            <a href="#home">HOME</a>
-            <a href="#about">ABOUT</a>
-            <a href="#gallery">GALLERY</a>
-            <a href="#contact">CONTACT</a>
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#cart">سبد خرید</a>
         </nav>
-
-        <div class="menu-icon">☰</div>
     </header>
-
+<img src="images/headset.jpg" alt="هدفون گیمینگ">
+    <!-- بخش معرفی -->
     <section class="hero" id="home">
-        <div class="overlay"></div>
-
-        <div class="hero-content">
-            <p class="subtitle">WELCOME TO THE UNKNOWN</p>
-
-            <h1>DARK<span>SIDE</span></h1>
-
-            <h2>ART BEYOND THE LIGHT</h2>
-
-            <p class="description">
-                We create what the world refuses to see.
-                Darkness is not the end. It's another beginning.
-            </p>
-
-            <a href="#gallery" class="main-btn">EXPLORE THE DARKNESS</a>
-        </div>
-
-        <div class="side-text">NO LIGHT WITHOUT SHADOW</div>
+        <h2>به دنیای گیمینگ خوش آمدید</h2>
+        <p>تجهیزات مورد علاقه خودت رو اینجا پیدا کن.</p>
+        <a href="#products" class="shop-btn">
+            مشاهده محصولات
+        </a>
     </section>
 
-    <section class="about" id="about">
-        <p class="section-label">// WHO WE ARE</p>
+    <!-- محصولات -->
+    <section id="products">
 
-        <h2>WE ARE <span>DARKSIDE</span></h2>
+        <h2 class="section-title">محصولات فروشگاه</h2>
 
-        <p>
-            Darkside is an independent underground art project.
-            A place for dark imagination, music, painting and rebellion.
-            We don't follow the rules. We create our own world.
-        </p>
-    </section>
+        <div class="container">
 
-    <section class="gallery" id="gallery">
-        <p class="section-label">// OUR WORLD</p>
+            <!-- محصول اول -->
+            <div class="box">
+                <img src="images/headset.jpg"
+                     alt="هدفون گیمینگ">
 
-        <h2>THE <span>GALLERY</span></h2>
+                <h3>هدفون گیمینگ</h3>
 
-        <div class="gallery-container">
+                <p>قیمت: 850,000 تومان</p>
 
-            <div class="gallery-card art">
-                <div class="card-info">
-                    <h3>DARK ART</h3>
-                    <p>Beyond imagination.</p>
-                </div>
+                <button class="add-btn"
+                        data-name="هدفون گیمینگ"
+                        data-price="850000">
+                    افزودن به سبد خرید
+                </button>
             </div>
 
-            <div class="gallery-card music">
-                <div class="card-info">
-                    <h3>UNDERGROUND</h3>
-                    <p>Sound of rebellion.</p>
-                </div>
+            <!-- محصول دوم -->
+            <div class="box">
+                <img src="images/keyboard.jpg"
+                     alt="کیبورد مکانیکی">
+
+                <h3>کیبورد مکانیکی</h3>
+
+                <p>قیمت: 1,200,000 تومان</p>
+
+                <button class="add-btn"
+                        data-name="کیبورد مکانیکی"
+                        data-price="1200000">
+                    افزودن به سبد خرید
+                </button>
             </div>
 
-            <div class="gallery-card vision">
-                <div class="card-info">
-                    <h3>VISION</h3>
-                    <p>See the unseen.</p>
-                </div>
+            <!-- محصول سوم -->
+            <div class="box">
+                <img src="images/mouse.jpg"
+                     alt="ماوس گیمینگ">
+
+                <h3>ماوس گیمینگ</h3>
+
+                <p>قیمت: 650,000 تومان</p>
+
+                <button class="add-btn"
+                        data-name="ماوس گیمینگ"
+                        data-price="650000">
+                    افزودن به سبد خرید
+                </button>
+            </div>
+
+            <!-- محصول چهارم -->
+            <div class="box">
+                <img src="images/monitor.jpg"
+                     alt="مانیتور گیمینگ">
+
+                <h3>مانیتور گیمینگ</h3>
+
+                <p>قیمت: 5,500,000 تومان</p>
+
+                <button class="add-btn"
+                        data-name="مانیتور گیمینگ"
+                        data-price="5500000">
+                    افزودن به سبد خرید
+                </button>
             </div>
 
         </div>
+
     </section>
 
-    <section class="quote">
-        <h2>"NOTHING IS MORE REAL THAN THE DARKNESS."</h2>
-        <p>— DARKSIDE</p>
-    </section>
+    <!-- سبد خرید -->
+    <section id="cart">
 
-    <footer id="contact">
-        <h2>DARK<span>SIDE</span></h2>
-        <p>ART • MUSIC • FREEDOM</p>
+        <h2 class="section-title">سبد خرید</h2>
 
-        <div class="social">
-            <a href="#">INSTAGRAM</a>
-            <a href="#">TELEGRAM</a>
+        <div class="cart-box">
+
+            <div id="cart-items">
+                هنوز محصولی انتخاب نکرده‌ای.
+            </div>
+
+            <h3 id="total">
+                مجموع: ۰ تومان
+            </h3>
+
+            <button id="clear-cart">
+                خالی کردن سبد خرید
+            </button>
+
         </div>
 
-        <p class="copyright">
-            © 2026 DARKSIDE. ALL RIGHTS RESERVED.
-        </p>
+    </section>
+
+    <!-- پایین سایت -->
+    <footer>
+        <p>© 2026 DARK SHOP</p>
+        <p>تمام حقوق محفوظ است.</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
