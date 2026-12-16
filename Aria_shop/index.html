@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DarkShop | فروشگاه گیمینگ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- سربرگ سایت -->
+    <header>
+        <h1>DARK SHOP</h1>
+        <p>فروشگاه تجهیزات گیمینگ</p>
+
+        <nav>
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#cart">سبد خرید</a>
+        </nav>
+    </header>
+<img src="images/headset.jpg" alt="هدفون گیمینگ">
+    <!-- بخش معرفی -->
+    <section class="hero" id="home">
+        <h2>به دنیای گیمینگ خوش آمدید</h2>
+        <p>تجهیزات مورد علاقه خودت رو اینجا پیدا کن.</p>
+        <a href="#products" class="shop-btn">
+            مشاهده محصولات
+        </a>
+    </section>
+
+    <!-- محصولات -->
+    <section id="products">
+
+        <h2 class="section-title">محصولات فروشگاه</h2>
+
+        <div class="container">
+
+            <!-- محصول اول -->
+            <div class="box">
+                <img src="images/headset.jpg"
+                     alt="هدفون گیمینگ">
+
+                <h3>هدفون گیمینگ</h3>
+
+                <p>قیمت: 850,000 تومان</p>
+
+                <button class="add-btn"
+                        data-name="هدفون گیمینگ"
+                        data-price="850000">
+                    افزودن به سبد خرید
+                </button>
+            </div>
+
+            <!-- محصول دوم -->
+            <div class="box">
+                <img src="images/keyboard.jpg"
+                     alt="کیبورد مکانیکی">
+
+                <h3>کیبورد مکانیکی</h3>
+
+                <p>قیمت: 1,200,000 تومان</p>
+
+                <button class="add-btn"
+                        data-name="کیبورد مکانیکی"
+                        data-price="1200000">
+                    افزودن به سبد خرید
+                </button>
+            </div>
+
+            <!-- محصول سوم -->
+            <div class="box">
+                <img src="images/mouse.jpg"
+                     alt="ماوس گیمینگ">
+
+                <h3>ماوس گیمینگ</h3>
+
+                <p>قیمت: 650,000 تومان</p>
+
+                <button class="add-btn"
+                        data-name="ماوس گیمینگ"
+                        data-price="650000">
+                    افزودن به سبد خرید
+                </button>
+            </div>
+
+            <!-- محصول چهارم -->
+            <div class="box">
+                <img src="images/monitor.jpg"
+                     alt="مانیتور گیمینگ">
+
+                <h3>مانیتور گیمینگ</h3>
+
+                <p>قیمت: 5,500,000 تومان</p>
+
+                <button class="add-btn"
+                        data-name="مانیتور گیمینگ"
+                        data-price="5500000">
+                    افزودن به سبد خرید
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- سبد خرید -->
+    <section id="cart">
+
+        <h2 class="section-title">سبد خرید</h2>
+
+        <div class="cart-box">
+
+            <div id="cart-items">
+                هنوز محصولی انتخاب نکرده‌ای.
+            </div>
+
+            <h3 id="total">
+                مجموع: ۰ تومان
+            </h3>
+
+            <button id="clear-cart">
+                خالی کردن سبد خرید
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- پایین سایت -->
+    <footer>
+        <p>© 2026 DARK SHOP</p>
+        <p>تمام حقوق محفوظ است.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

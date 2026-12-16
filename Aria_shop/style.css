@@ -1,0 +1,257 @@
+
+/* تنظیمات کلی */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #101018;
+    color: white;
+    font-family: Tahoma, sans-serif;
+}
+
+/* سربرگ */
+
+header {
+    background-color: #191925;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid #00e5ff;
+}
+
+header h1 {
+    color: #00e5ff;
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #aaa;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* بخش معرفی */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(
+        135deg,
+        #191925,
+        #252540
+    );
+}
+
+.hero h2 {
+    color: #00e5ff;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+}
+
+.shop-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background-color: #00e5ff;
+    color: #101018;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* عنوان بخش محصولات */
+
+.section-title {
+    text-align: center;
+    margin: 45px 0 30px;
+    color: #00e5ff;
+}
+
+/* چیدمان چهار باکس */
+
+.container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    padding: 30px;
+}
+
+/* طراحی باکس محصولات */
+
+.box {
+    background-color: #202030;
+    border: 1px solid #333;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding-bottom: 20px;
+
+    transition: 0.3s;
+}
+
+/* افکت حرکت موس */
+
+.box:hover {
+    transform: translateY(-8px);
+
+    border-color: #00e5ff;
+
+    box-shadow: 0 0 20px #00e5ff55;
+}
+
+/* عکس محصولات */
+
+.box img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+}
+
+/* عنوان محصولات */
+
+.box h3 {
+    color: #00e5ff;
+    margin: 20px 0;
+}
+
+/* قیمت */
+
+.box p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* دکمه خرید */
+
+button {
+    background-color: #00e5ff;
+    color: #101018;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: white;
+    transform: scale(1.04);
+}
+
+/* سبد خرید */
+
+.cart-box {
+    background-color: #202030;
+
+    max-width: 700px;
+
+    margin: 20px auto 50px;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+#cart-items {
+    margin-bottom: 25px;
+    line-height: 2.5;
+}
+
+#total {
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+/* دکمه خالی کردن سبد */
+
+#clear-cart {
+    background-color: #ff4757;
+    color: white;
+}
+
+/* پایین سایت */
+
+footer {
+    background-color: #191925;
+
+    text-align: center;
+
+    padding: 25px;
+
+    color: #aaa;
+
+    border-top: 1px solid #00e5ff;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* نمایش در تبلت */
+
+@media (max-width: 900px) {
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* نمایش در موبایل */
+
+@media (max-width: 550px) {
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+}
